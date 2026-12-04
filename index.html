@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Survival Arena - Single Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="hud">
+        <div id="crosshair">+</div>
+        <div id="stats">
+            <div>HP: <span id="hp">100</span></div>
+            <div>Ammo: <span id="ammo">30</span> / ∞</div>
+            <div>Eliminations: <span id="kills">0</span></div>
+            <div>Zone Radius: <span id="zone">100</span>m</div>
+        </div>
+        <div id="instructions">
+            Klik layar untuk mulai bermain<br>
+            <b>W A S D</b>: Gerak | <b>Spasi</b>: Lompat | <b>Shift</b>: Lari | <b>Klik Kiri</b>: Tembak | <b>R</b>: Reload
+        </div>
+    </div>
+    <div id="game-over" class="hidden">
+        <h1 id="end-title">GAME OVER</h1>
+        <p>Total Eliminasi: <span id="final-kills">0</span></p>
+        <button onclick="location.reload()">Main Lagi</button>
+    </div>
+
+    <!-- Three.js dari CDN agar langsung jalan di Vercel tanpa build step rumit -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
